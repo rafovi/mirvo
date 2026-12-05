@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
   <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=14">
   <!-- Стабильная высота экрана (Telegram / Instagram / Google меняют высоту окна при прокрутке) -->
   <script>(function(){var w=innerWidth,d=document.documentElement;d.classList.add('js','is-loading');var mouse=matchMedia('(hover: hover)').matches;function s(){d.style.setProperty('--vh',innerHeight/100+'px')}s();addEventListener('resize',function(){if(mouse||innerWidth!==w){w=innerWidth;s()}})})();</script>
 </head>
@@ -50,10 +50,6 @@
             </div>
             <div class="hero__scene" data-reveal>
               <canvas class="house" aria-hidden="true"></canvas>
-              <a class="badge" href="#request" aria-label="Замовити безкоштовний замір" data-i18n-aria="hero.badgeAria">
-                <svg class="badge__ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="badge-path" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#badge-path" textLength="292" lengthAdjust="spacing" data-i18n="hero.badge">ЗАМОВИТИ ЗАМІР • БЕЗКОШТОВНО •</textPath></text></svg>
-                <span class="badge__core"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v14M2 9h14" stroke="currentColor" stroke-width="1.8"/></svg></span>
-              </a>
               <div class="build">
                 <p class="build__hint"><i></i><span data-i18n="hero.hint">Гортайте — будуємо</span></p>
                 <div class="build__row">
@@ -262,13 +258,12 @@
             <div class="tape__ptr" aria-hidden="true"><span class="tape__bubble"><b>60</b> <span data-i18n="u.m2">м²</span></span></div>
           </div>
         </div>
-        </div>
         <div class="packs__grid" data-stagger>
           <article class="pack">
             <h3 class="pack__name" data-i18n="pk.1n">Косметичний</h3>
             <p class="pack__for" data-i18n="pk.1f">Освіжити квартиру без перепланування</p>
             <p class="pack__price"><span data-i18n="from">від</span> <b>4 500</b> <span data-i18n="u.uahm2">₴/м²</span></p>
-            <p class="pack__total"><span data-i18n="pk.total">Разом за</span> <span class="pack__area">60</span> <span data-i18n="u.m2">м²</span>: <b class="odo" data-rate="4500">270 000</b> <span>₴</span></p>
+            <p class="pack__total"><span class="pack__lbl"><span data-i18n="pk.total">Разом за</span> <span class="pack__area">60</span>&nbsp;<span data-i18n="u.m2">м²</span>:</span> <b class="odo" data-rate="4500">270 000</b> <span>₴</span></p>
             <ul class="pack__list">
               <li data-i18n="pk.1a">Вирівнювання та фарбування стін</li>
               <li data-i18n="pk.1b">Нова підлога: ламінат або вініл</li>
@@ -283,7 +278,7 @@
             <h3 class="pack__name" data-i18n="pk.2n">Капітальний</h3>
             <p class="pack__for" data-i18n="pk.2f">Новобудова або вторинка «до бетону»</p>
             <p class="pack__price"><span data-i18n="from">від</span> <b>8 500</b> <span data-i18n="u.uahm2">₴/м²</span></p>
-            <p class="pack__total"><span data-i18n="pk.total">Разом за</span> <span class="pack__area">60</span> <span data-i18n="u.m2">м²</span>: <b class="odo" data-rate="8500">510 000</b> <span>₴</span></p>
+            <p class="pack__total"><span class="pack__lbl"><span data-i18n="pk.total">Разом за</span> <span class="pack__area">60</span>&nbsp;<span data-i18n="u.m2">м²</span>:</span> <b class="odo" data-rate="8500">510 000</b> <span>₴</span></p>
             <ul class="pack__list">
               <li data-i18n="pk.2a">Нова електрика та сантехніка</li>
               <li data-i18n="pk.2b">Стяжка, штукатурка, шпаклівка</li>
@@ -297,7 +292,7 @@
             <h3 class="pack__name" data-i18n="pk.3n">Дизайнерський</h3>
             <p class="pack__for" data-i18n="pk.3f">Ремонт за дизайн-проєктом під ключ</p>
             <p class="pack__price"><span data-i18n="from">від</span> <b>13 500</b> <span data-i18n="u.uahm2">₴/м²</span></p>
-            <p class="pack__total"><span data-i18n="pk.total">Разом за</span> <span class="pack__area">60</span> <span data-i18n="u.m2">м²</span>: <b class="odo" data-rate="13500">810 000</b> <span>₴</span></p>
+            <p class="pack__total"><span class="pack__lbl"><span data-i18n="pk.total">Разом за</span> <span class="pack__area">60</span>&nbsp;<span data-i18n="u.m2">м²</span>:</span> <b class="odo" data-rate="13500">810 000</b> <span>₴</span></p>
             <ul class="pack__list">
               <li data-i18n="pk.3a">Дизайн-проєкт і 3D-візуалізації</li>
               <li data-i18n="pk.3b">Складні стелі, ніші, приховані двері</li>
