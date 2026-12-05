@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIRVO — ремонт і будівництво у Києві та Львові</title>
+  <meta name="description" content="MIRVO — ремонт квартир під ключ, будівництво будинків, архітектурні та дизайн-проєкти у Києві та Львові. Фіксований кошторис і гарантія 5 років.">
+  <meta name="theme-color" content="#f3eee3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111111'/%3E%3Crect x='40' y='40' width='12' height='12' fill='%23d9541e'/%3E%3Ctext x='12' y='44' font-family='Arial' font-weight='700' font-size='34' fill='%23f3eee3'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=13">
+  <!-- Стабильная высота экрана (Telegram / Instagram / Google меняют высоту окна при прокрутке) -->
+  <script>(function(){var w=innerWidth,d=document.documentElement;d.classList.add('js','is-loading');var mouse=matchMedia('(hover: hover)').matches;function s(){d.style.setProperty('--vh',innerHeight/100+'px')}s();addEventListener('resize',function(){if(mouse||innerWidth!==w){w=innerWidth;s()}})})();</script>
+</head>
+<body>
+  <div class="pre" aria-hidden="true">
+    <div class="pre__in">
+      <div class="pre__logo"><span><i>M</i></span><span><i>I</i></span><span><i>R</i></span><span><i>V</i></span><span><i>O</i></span><b class="pre__sq"></b></div>
+      <div class="pre__foot"><span class="pre__txt" data-i18n="pre.txt">Ремонт і будівництво</span><span class="pre__num">0</span></div>
+      <div class="pre__bar"><i></i></div>
+    </div>
+  </div>
+  <div id="site-header"></div>
+  <script src="js/layout.js?v=4"></script>
+
+  <main>
+    <!-- 1. Первый экран: светлый, 3D-дом строится от прокрутки (экран прилипает) -->
+    <section class="hero" id="top">
+      <div class="hero__track">
+        <div class="hero__sticky">
+          <div class="hero__in wrap">
+            <div class="hero__text">
+              <p class="label" data-reveal><span data-i18n="hero.label">Ремонт і будівництво · Київ · Львів</span></p>
+              <h1 class="h1 hero__title" data-split data-i18n="hero.title">Ремонт під ключ за кошторисом, який <em>не росте</em></h1>
+              <div class="hero__info" data-reveal>
+                <p class="hero__sub" data-i18n="hero.sub">Фіксуємо ціну в договорі ще до старту робіт. Власні бригади, щотижневий фотозвіт і гарантія 5 років.</p>
+                <div class="hero__price">
+                  <span class="hero__from" data-i18n="from">від</span>
+                  <strong data-i18n="hero.price">8 500 ₴/м²</strong>
+                  <span class="hero__note" data-i18n="hero.priceNote">ремонт під ключ<br>з чорновими матеріалами</span>
+                </div>
+              </div>
+              <div class="hero__btns" data-reveal>
+                <a class="btn btn--accent" href="#calc"><span data-i18n="cta.calc">Розрахувати вартість</span></a>
+                <a class="btn btn--ghost" href="#works"><span data-i18n="cta.works">Дивитися роботи</span></a>
+              </div>
+            </div>
+            <div class="hero__scene" data-reveal>
+              <canvas class="house" aria-hidden="true"></canvas>
+              <a class="badge" href="#request" aria-label="Замовити безкоштовний замір" data-i18n-aria="hero.badgeAria">
+                <svg class="badge__ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="badge-path" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#badge-path" textLength="292" lengthAdjust="spacing" data-i18n="hero.badge">ЗАМОВИТИ ЗАМІР • БЕЗКОШТОВНО •</textPath></text></svg>
+                <span class="badge__core"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v14M2 9h14" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              </a>
+              <div class="build">
+                <p class="build__hint"><i></i><span data-i18n="hero.hint">Гортайте — будуємо</span></p>
+                <div class="build__row">
+                  <span class="build__num"><b>01</b> / 06</span>
+                  <span class="build__names"><span class="is-active" data-i18n="b.1">Фундамент</span><span data-i18n="b.2">Риштування і кран</span><span data-i18n="b.3">Стіни</span><span data-i18n="b.4">Вікна</span><span data-i18n="b.5">Дах</span><span data-i18n="b.6">Будинок готовий</span></span>
+                </div>
+                <div class="build__bar"><i></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__facts wrap" data-stagger>
+        <div class="fact"><b data-count="12">12</b><span data-i18n="fact.1">років на ринку</span></div>
+        <div class="fact"><b data-count="340" data-suffix="+">340+</b><span data-i18n="fact.2">об’єктів здано</span></div>
+        <div class="fact"><b data-count="5">5</b><span data-i18n="fact.3">років гарантії</span></div>
+        <div class="fact"><b data-count="2">2</b><span data-i18n="fact.4">міста: Київ і Львів</span></div>
+      </div>
+    </section>
+
+    <!-- 2. Услуги -->
+    <section class="sec services" id="services">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="label" data-reveal><span data-i18n="srv.label">01 — Послуги</span></p>
+          <h2 class="h2" data-split data-i18n="srv.title">Чотири напрями.<br class="d"> <em>Одна</em> команда&nbsp;— від<br class="d"> креслення до ключів</h2>
+        </div>
+        <div class="services__grid" data-stagger data-acc>
+          <a class="srv is-open" id="s-remont" href="#calc" data-srv="remont">
+            <div class="srv__img"><img class="srv__g" src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?w=1400&q=72&auto=format&fit=crop" alt="" aria-hidden="true" decoding="async"><img class="srv__c" src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?w=1400&q=72&auto=format&fit=crop" alt="Майстер на драбині у кімнаті під час ремонту" data-i18n-alt="alt.1" decoding="async"></div>
+            <span class="srv__shade"></span>
+            <div class="srv__side" aria-hidden="true"><i class="srv__num">01</i><span class="srv__vt" data-i18n="m.remont">Ремонт під ключ</span><span class="srv__plus"></span></div>
+            <div class="srv__body">
+              <i class="srv__num">01</i>
+              <h3 class="srv__title" data-i18n="m.remont">Ремонт під ключ</h3>
+              <p class="srv__text" data-i18n="srv.1">Квартири та будинки: від демонтажу до клінінгу. Один кошторис, один відповідальний.</p>
+              <div class="srv__foot"><span class="srv__price" data-i18n="m.remontP">від 8 500 ₴/м²</span><span class="arrow"></span></div>
+            </div>
+          </a>
+          <a class="srv" id="s-build" href="#calc" data-srv="build">
+            <div class="srv__img"><img class="srv__g" src="https://images.unsplash.com/photo-1785585508871-ba4cf66d6728?w=1400&q=72&auto=format&fit=crop" alt="" aria-hidden="true" decoding="async"><img class="srv__c" src="https://images.unsplash.com/photo-1785585508871-ba4cf66d6728?w=1400&q=72&auto=format&fit=crop" alt="Каркас будинку під час будівництва" data-i18n-alt="alt.2" decoding="async"></div>
+            <span class="srv__shade"></span>
+            <div class="srv__side" aria-hidden="true"><i class="srv__num">02</i><span class="srv__vt" data-i18n="m.build">Будівництво будинків</span><span class="srv__plus"></span></div>
+            <div class="srv__body">
+              <i class="srv__num">02</i>
+              <h3 class="srv__title" data-i18n="m.build">Будівництво будинків</h3>
+              <p class="srv__text" data-i18n="srv.2">Приватні будинки під ключ: фундамент, коробка, покрівля, інженерія й оздоблення.</p>
+              <div class="srv__foot"><span class="srv__price" data-i18n="m.buildP">від 26 000 ₴/м²</span><span class="arrow"></span></div>
+            </div>
+          </a>
+          <a class="srv" id="s-arch" href="#calc" data-srv="arch">
+            <div class="srv__img"><img class="srv__g" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1400&q=72&auto=format&fit=crop" alt="" aria-hidden="true" decoding="async"><img class="srv__c" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1400&q=72&auto=format&fit=crop" alt="Архітектор креслить план олівцем і лінійкою" data-i18n-alt="alt.3" decoding="async"></div>
+            <span class="srv__shade"></span>
+            <div class="srv__side" aria-hidden="true"><i class="srv__num">03</i><span class="srv__vt" data-i18n="m.arch">Архітектурний проєкт</span><span class="srv__plus"></span></div>
+            <div class="srv__body">
+              <i class="srv__num">03</i>
+              <h3 class="srv__title" data-i18n="m.arch">Архітектурний проєкт</h3>
+              <p class="srv__text" data-i18n="srv.3">Планування, фасади, конструктив і документи для дозволу на будівництво.</p>
+              <div class="srv__foot"><span class="srv__price" data-i18n="m.archP">від 650 ₴/м²</span><span class="arrow"></span></div>
+            </div>
+          </a>
+          <a class="srv" id="s-design" href="#calc" data-srv="design">
+            <div class="srv__img"><img class="srv__g" src="https://images.unsplash.com/photo-1664638413302-d1ca29ac885b?w=1400&q=72&auto=format&fit=crop" alt="" aria-hidden="true" decoding="async"><img class="srv__c" src="https://images.unsplash.com/photo-1664638413302-d1ca29ac885b?w=1400&q=72&auto=format&fit=crop" alt="Дизайнер підбирає зразки матеріалів" data-i18n-alt="alt.4" decoding="async"></div>
+            <span class="srv__shade"></span>
+            <div class="srv__side" aria-hidden="true"><i class="srv__num">04</i><span class="srv__vt" data-i18n="m.design">Дизайн-проєкт</span><span class="srv__plus"></span></div>
+            <div class="srv__body">
+              <i class="srv__num">04</i>
+              <h3 class="srv__title" data-i18n="m.design">Дизайн-проєкт</h3>
+              <p class="srv__text" data-i18n="srv.4">3D-візуалізації, креслення для бригади та підбір матеріалів у межах бюджету.</p>
+              <div class="srv__foot"><span class="srv__price" data-i18n="m.designP">від 900 ₴/м²</span><span class="arrow"></span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Портфолио: карусель, фото ч/б → цвет -->
+    <section class="sec works" id="works">
+      <div class="wrap">
+        <div class="sec__head sec__head--row">
+          <div>
+            <p class="label label--light" data-reveal><span data-i18n="works.label">02 — Портфоліо</span></p>
+            <h2 class="h2" data-split data-i18n="works.title">Здані об’єкти.<br class="d"> Без <em>рендерів</em></h2>
+          </div>
+          <a class="btn btn--light" href="portfolio.html" data-reveal><span data-i18n="cta.allWorks">Усі роботи</span></a>
+        </div>
+        <div class="car" data-car data-reveal>
+          <div class="car__tabs" role="tablist" aria-label="Проєкти" data-i18n-aria="aria.projects"><button class="car__tab is-active" type="button" role="tab" aria-selected="true"><i>01</i><span data-i18n="w.1tab">Квартира</span></button><button class="car__tab" type="button" role="tab" aria-selected="false"><i>02</i><span data-i18n="w.2tab">Кухня</span></button><button class="car__tab" type="button" role="tab" aria-selected="false"><i>03</i><span data-i18n="w.3tab">Ванна</span></button><button class="car__tab" type="button" role="tab" aria-selected="false"><i>04</i><span data-i18n="w.4tab">Спальня</span></button><button class="car__tab" type="button" role="tab" aria-selected="false"><i>05</i><span data-i18n="w.5tab">Лофт</span></button></div>
+          <div class="car__stage">
+            <div class="car__info">
+              <div class="car__texts">
+              <div class="car__text is-active">
+                <span class="car__meta" data-i18n="w.1y">Київ · 2025</span>
+                <h3 class="car__title" data-i18n="w.1">Квартира в ЖК «Новопечерські Липки»</h3>
+                <p class="car__desc" data-i18n="w.1d">Світла вітальня з кухнею, дві спальні й гардеробна. Перепланування погодили за три тижні.</p>
+                <dl class="car__facts"><div><dt data-i18n="w.area">Площа</dt><dd>96 <span data-i18n="u.m2">м²</span></dd></div><div><dt data-i18n="w.term">Термін</dt><dd data-i18n="w.1t">5 міс.</dd></div><div><dt data-i18n="w.type">Формат</dt><dd data-i18n="w.1p">Під ключ</dd></div></dl>
+                <small class="car__addr" data-i18n="w.1a">Київ, вул. Драгомирова</small>
+              </div>
+              <div class="car__text">
+                <span class="car__meta" data-i18n="w.2y">Львів · 2025</span>
+                <h3 class="car__title" data-i18n="w.2">Кухня-вітальня</h3>
+                <p class="car__desc" data-i18n="w.2d">Острів з кварциту, прихована витяжка й підсвітка робочої зони. Меблі — за кресленнями дизайнера.</p>
+                <dl class="car__facts"><div><dt data-i18n="w.area">Площа</dt><dd>42 <span data-i18n="u.m2">м²</span></dd></div><div><dt data-i18n="w.term">Термін</dt><dd data-i18n="w.2t">10 тижнів</dd></div><div><dt data-i18n="w.type">Формат</dt><dd data-i18n="w.2p">Дизайн + ремонт</dd></div></dl>
+                <small class="car__addr" data-i18n="w.2a">Львів, вул. Стрийська</small>
+              </div>
+              <div class="car__text">
+                <span class="car__meta" data-i18n="w.3y">Київ · 2024</span>
+                <h3 class="car__title" data-i18n="w.3">Ванна кімната</h3>
+                <p class="car__desc" data-i18n="w.3d">Плитка великого формату під мармур, дві раковини, інсталяції й тепла підлога.</p>
+                <dl class="car__facts"><div><dt data-i18n="w.area">Площа</dt><dd>9 <span data-i18n="u.m2">м²</span></dd></div><div><dt data-i18n="w.term">Термін</dt><dd data-i18n="w.3t">4 тижні</dd></div><div><dt data-i18n="w.type">Формат</dt><dd data-i18n="w.3p">Капітальний</dd></div></dl>
+                <small class="car__addr" data-i18n="w.3a">Київ, вул. Антоновича</small>
+              </div>
+              <div class="car__text">
+                <span class="car__meta" data-i18n="w.4y">Київ · 2024</span>
+                <h3 class="car__title" data-i18n="w.4">Спальня з гардеробною</h3>
+                <p class="car__desc" data-i18n="w.4d">Шумоізоляція стін, тепла підлога, вбудована гардеробна й приховані двері.</p>
+                <dl class="car__facts"><div><dt data-i18n="w.area">Площа</dt><dd>24 <span data-i18n="u.m2">м²</span></dd></div><div><dt data-i18n="w.term">Термін</dt><dd data-i18n="w.4t">6 тижнів</dd></div><div><dt data-i18n="w.type">Формат</dt><dd data-i18n="w.4p">Капітальний</dd></div></dl>
+                <small class="car__addr" data-i18n="w.4a">Київ, вул. Михайла Бойчука</small>
+              </div>
+              <div class="car__text">
+                <span class="car__meta" data-i18n="w.5y">Львів · 2023</span>
+                <h3 class="car__title" data-i18n="w.5">Лофт у старому фонді</h3>
+                <p class="car__desc" data-i18n="w.5d">Відкрили цеглу 1910-х років, підсилили перекриття й облаштували антресоль.</p>
+                <dl class="car__facts"><div><dt data-i18n="w.area">Площа</dt><dd>134 <span data-i18n="u.m2">м²</span></dd></div><div><dt data-i18n="w.term">Термін</dt><dd data-i18n="w.5t">7 міс.</dd></div><div><dt data-i18n="w.type">Формат</dt><dd data-i18n="w.5p">Під ключ</dd></div></dl>
+                <small class="car__addr" data-i18n="w.5a">Львів, вул. Князя Романа</small>
+              </div>
+              </div>
+              <div class="car__nav">
+                <button class="car__btn car__prev" type="button" aria-label="Попередній проєкт" data-i18n-aria="aria.prev"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M17 7H1M7 1L1 7l6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                <button class="car__btn car__next" type="button" aria-label="Наступний проєкт" data-i18n-aria="aria.next"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M1 7h16M11 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+                <span class="car__count"><b>01</b> / 05</span>
+              </div>
+            </div>
+            <div class="car__media"><figure class="car__slide is-active"><div class="car__clip"><img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1400&q=74&auto=format&fit=crop" alt="Вітальня з великим вікном" data-i18n-alt="alt.5" decoding="async"></div></figure><figure class="car__slide"><div class="car__clip"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1400&q=74&auto=format&fit=crop" alt="Біла кухня з мармуровим островом" data-i18n-alt="alt.6" decoding="async"></div></figure><figure class="car__slide"><div class="car__clip"><img src="https://images.unsplash.com/photo-1564540579594-0930edb6de43?w=1400&q=74&auto=format&fit=crop" alt="Ванна кімната з двома раковинами" data-i18n-alt="alt.7" decoding="async"></div></figure><figure class="car__slide"><div class="car__clip"><img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1400&q=74&auto=format&fit=crop" alt="Спальня зі світлим ліжком і люстрою" data-i18n-alt="alt.8" decoding="async"></div></figure><figure class="car__slide"><div class="car__clip"><img src="https://images.unsplash.com/photo-1505873242700-f289a29e1e0f?w=1400&q=74&auto=format&fit=crop" alt="Простора квартира-лофт з цегляною стіною" data-i18n-alt="alt.9" decoding="async"></div></figure></div>
+          </div>
+          <div class="car__progress"><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Этапы на весь экран (липучка) -->
+    <section class="stages" id="stages" style="--n:6">
+      <div class="stages__sticky">
+        <div class="stages__bgs"><figure class="stages__bg is-open"><div class="stages__clip"><img src="https://images.unsplash.com/photo-1772442198624-4fc4d7281e89?w=1920&q=72&auto=format&fit=crop" alt="Інженер вивчає креслення на об’єкті" data-i18n-alt="alt.10" decoding="async"></div><span class="stages__edge"><i></i></span></figure><figure class="stages__bg"><div class="stages__clip"><img src="https://images.unsplash.com/photo-1608303588026-884930af2559?w=1920&q=72&auto=format&fit=crop" alt="Обговорення креслень і кошторису" data-i18n-alt="alt.11" decoding="async"></div><span class="stages__edge"><i></i></span></figure><figure class="stages__bg"><div class="stages__clip"><img src="https://images.unsplash.com/photo-1503387837-b154d5074bd2?w=1920&q=72&auto=format&fit=crop" alt="Робота над кресленням" data-i18n-alt="alt.12" decoding="async"></div><span class="stages__edge"><i></i></span></figure><figure class="stages__bg"><div class="stages__clip"><img src="https://images.unsplash.com/photo-1634586648651-f1fb9ec10d90?w=1920&q=72&auto=format&fit=crop" alt="Кімната під час чорнових робіт" data-i18n-alt="alt.13" decoding="async"></div><span class="stages__edge"><i></i></span></figure><figure class="stages__bg"><div class="stages__clip"><img src="https://images.unsplash.com/photo-1768839725085-829e6ac7ac26?w=1920&q=72&auto=format&fit=crop" alt="Майстер наносить шпаклівку на стіну" data-i18n-alt="alt.14" decoding="async"></div><span class="stages__edge"><i></i></span></figure><figure class="stages__bg"><div class="stages__clip"><img src="https://images.unsplash.com/photo-1724582586529-62622e50c0b3?w=1920&q=72&auto=format&fit=crop" alt="Готова вітальня після ремонту" data-i18n-alt="alt.15" decoding="async"></div><span class="stages__edge"><i></i></span></figure></div>
+        <div class="stages__shade" aria-hidden="true"></div>
+        <div class="stages__ui wrap">
+          <div class="stages__top">
+            <p class="label label--light"><span data-i18n="st.label">03 — Шість етапів без сюрпризів</span></p>
+            <span class="stages__count"><b>01</b> / 06</span>
+          </div>
+          <div class="stages__main">
+            <div class="stages__left">
+              <div class="stages__nums" aria-hidden="true"><span class="is-active">01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span></div>
+              <div class="stages__items"><div class="stages__item is-active"><h3 data-i18n="st.1t">Замір і консультація</h3><p data-i18n="st.1">Інженер приїжджає в зручний час, робить лазерний замір і фіксує всі побажання. Безкоштовно.</p><span class="stages__term" data-i18n="st.1d">1 день</span></div><div class="stages__item"><h3 data-i18n="st.2t">Проєкт і кошторис</h3><p data-i18n="st.2">Креслення для бригади та детальний кошторис: кожна робота й матеріал окремим рядком.</p><span class="stages__term" data-i18n="st.2d">3–10 днів</span></div><div class="stages__item"><h3 data-i18n="st.3t">Договір з фіксованою ціною</h3><p data-i18n="st.3">Ціна й терміни прописані в договорі. Оплата поетапно — лише за виконані роботи.</p><span class="stages__term" data-i18n="st.3d">1 день</span></div><div class="stages__item"><h3 data-i18n="st.4t">Чорнові роботи</h3><p data-i18n="st.4">Демонтаж, електрика, сантехніка, стяжка й штукатурка. Приховані роботи фотографуємо.</p><span class="stages__term" data-i18n="st.4d">4–8 тижнів</span></div><div class="stages__item"><h3 data-i18n="st.5t">Чистові роботи</h3><p data-i18n="st.5">Плитка, підлога, фарбування, двері та світло. Щотижня — фотозвіт у месенджер.</p><span class="stages__term" data-i18n="st.5d">4–10 тижнів</span></div><div class="stages__item"><h3 data-i18n="st.6t">Клінінг і здача</h3><p data-i18n="st.6">Прибираємо після ремонту, разом перевіряємо кожну кімнату й передаємо ключі та гарантію.</p><span class="stages__term" data-i18n="st.6d">2 дні</span></div></div>
+            </div>
+            <div class="stages__side">
+              <div class="stages__card"><img class="is-on" src="https://images.unsplash.com/photo-1762146828422-50a8bd416d3c?w=700&q=72&auto=format&fit=crop" alt="Креслення на столі" data-i18n-alt="alt.16" decoding="async"><img class="" src="https://images.unsplash.com/photo-1664638413302-d1ca29ac885b?w=700&q=72&auto=format&fit=crop" alt="Зразки матеріалів" data-i18n-alt="alt.17" decoding="async"><img class="" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700&q=72&auto=format&fit=crop" alt="Архітектор з олівцем і лінійкою" data-i18n-alt="alt.18" decoding="async"><img class="" src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?w=700&q=72&auto=format&fit=crop" alt="Майстер на драбині" data-i18n-alt="alt.19" decoding="async"><img class="" src="https://images.unsplash.com/photo-1523413307857-ef24c53571ae?w=700&q=72&auto=format&fit=crop" alt="Укладання плитки" data-i18n-alt="alt.20" decoding="async"><img class="" src="https://images.unsplash.com/photo-1588854337236-6889d631faa8?w=700&q=72&auto=format&fit=crop" alt="Готова кухня" data-i18n-alt="alt.21" decoding="async"></div>
+              <ol class="stages__list"><li class="is-active"><button type="button"><i>01</i><span data-i18n="st.1t">Замір і консультація</span></button></li><li><button type="button"><i>02</i><span data-i18n="st.2t">Проєкт і кошторис</span></button></li><li><button type="button"><i>03</i><span data-i18n="st.3t">Договір з фіксованою ціною</span></button></li><li><button type="button"><i>04</i><span data-i18n="st.4t">Чорнові роботи</span></button></li><li><button type="button"><i>05</i><span data-i18n="st.5t">Чистові роботи</span></button></li><li><button type="button"><i>06</i><span data-i18n="st.6t">Клінінг і здача</span></button></li></ol>
+            </div>
+          </div>
+          <div class="stages__track"><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Колода карточек: почему MIRVO -->
+    <section class="sec why" id="why">
+      <div class="why__in wrap">
+        <div class="why__text">
+          <p class="label" data-reveal><span data-i18n="why.label">04 — Чому MIRVO</span></p>
+          <h2 class="h2" data-split data-i18n="why.title">П’ять обіцянок,<br class="d"> які ми <em>пишемо</em><br class="d"> у договорі</h2>
+          <p class="why__lead" data-reveal data-i18n="why.lead">Не «якісно й недорого», а конкретні умови, за які ми відповідаємо грошима.</p>
+          <div class="why__ctrl" data-reveal>
+            <button class="btn btn--ghost why__next" type="button"><span data-i18n="why.next">Наступна</span></button>
+            <span class="why__count"><b>1</b> / 5</span>
+          </div>
+        </div>
+        <div class="deck" data-reveal>
+          <article class="deck__card deck__card--ink"><i>01</i><h3 data-i18n="why.1t">Ціна не зміниться</h3><p data-i18n="why.1">Кошторис фіксуємо в договорі. Якщо ми помилилися в розрахунку — різницю покриваємо самі.</p></article>
+          <article class="deck__card deck__card--accent"><i>02</i><h3 data-i18n="why.2t">Терміни з неустойкою</h3><p data-i18n="why.2">За кожен день затримки з нашої вини — 0,1% від вартості етапу на вашу користь.</p></article>
+          <article class="deck__card deck__card--paper"><i>03</i><h3 data-i18n="why.3t">Фотозвіт щотижня</h3><p data-i18n="why.3">Щоп’ятниці — фото й відео з об’єкта. Приховані роботи знімаємо до того, як закрити стіни.</p></article>
+          <article class="deck__card deck__card--sand"><i>04</i><h3 data-i18n="why.4t">Власні бригади</h3><p data-i18n="why.4">Без субпідрядників «з оголошення». Кожен майстер працює з нами від трьох років.</p></article>
+          <article class="deck__card deck__card--ink"><i>05</i><h3 data-i18n="why.5t">Гарантія 5 років</h3><p data-i18n="why.5">Виправляємо гарантійні випадки за 10 робочих днів — безкоштовно, з нашими матеріалами.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Пакеты -->
+    <section class="sec packs" id="packs">
+      <div class="wrap">
+        <div class="sec__head sec__head--row">
+          <div>
+            <p class="label" data-reveal><span data-i18n="pk.label">05 — Пакети ремонту</span></p>
+            <h2 class="h2" data-split data-i18n="pk.title">Три рівні.<br class="d"> Ціна за <em>квадратний метр</em></h2>
+          </div>
+          <p class="packs__note" data-reveal data-i18n="pk.note">Вартість роботи й чорнових матеріалів. Чистові матеріали обираєте ви — купуємо їх зі знижкою партнера.</p>
+        </div>
+        <div class="calc" data-reveal>
+          <div class="calc__head">
+            <p class="calc__label"><span data-i18n="pk.area">Площа вашої квартири</span> <b class="calc__val"><span>60</span> <span data-i18n="u.m2">м²</span></b></p>
+            <div class="calc__chips"><button type="button" data-area="45">45 <span data-i18n="u.m2">м²</span></button><button type="button" data-area="60" class="is-active">60 <span data-i18n="u.m2">м²</span></button><button type="button" data-area="85">85 <span data-i18n="u.m2">м²</span></button><button type="button" data-area="120">120 <span data-i18n="u.m2">м²</span></button></div>
+          </div>
+          <div class="tape" data-tape role="slider" tabindex="0" aria-label="Площа, м²" data-i18n-aria="aria.area" aria-valuemin="20" aria-valuemax="250" aria-valuenow="60" data-min="20" data-max="250" data-value="60">
+            <div class="tape__view"><div class="tape__strip" aria-hidden="true"><div class="tape__ticks"></div><i class="tape__hook"></i></div></div>
+            <div class="tape__case" aria-hidden="true"><span class="tape__dial"><b>MIRVO</b></span><i class="tape__lock"></i></div>
+            <div class="tape__ptr" aria-hidden="true"><span class="tape__bubble"><b>60</b> <span data-i18n="u.m2">м²</span></span></div>
+          </div>
+        </div>
+        </div>
+        <div class="packs__grid" data-stagger>
+          <article class="pack">
+            <h3 class="pack__name" data-i18n="pk.1n">Косметичний</h3>
+            <p class="pack__for" data-i18n="pk.1f">Освіжити квартиру без перепланування</p>
+            <p class="pack__price"><span data-i18n="from">від</span> <b>4 500</b> <span data-i18n="u.uahm2">₴/м²</span></p>
+            <p class="pack__total"><span data-i18n="pk.total">Разом за</span> <span class="pack__area">60</span> <span data-i18n="u.m2">м²</span>: <b class="odo" data-rate="4500">270 000</b> <span>₴</span></p>
+            <ul class="pack__list">
+              <li data-i18n="pk.1a">Вирівнювання та фарбування стін</li>
+              <li data-i18n="pk.1b">Нова підлога: ламінат або вініл</li>
+              <li data-i18n="pk.1c">Заміна розеток і світильників</li>
+              <li data-i18n="pk.1d">Монтаж дверей і плінтусів</li>
+            </ul>
+            <p class="pack__term" data-i18n="pk.1t">Термін: від 4 тижнів</p>
+            <button class="btn btn--ghost pack__btn" type="button" data-pack="Косметичний"><span data-i18n="pk.choose">Обрати пакет</span></button>
+          </article>
+          <article class="pack pack--hit">
+            <span class="pack__tag" data-i18n="pk.hit">Обирають найчастіше</span>
+            <h3 class="pack__name" data-i18n="pk.2n">Капітальний</h3>
+            <p class="pack__for" data-i18n="pk.2f">Новобудова або вторинка «до бетону»</p>
+            <p class="pack__price"><span data-i18n="from">від</span> <b>8 500</b> <span data-i18n="u.uahm2">₴/м²</span></p>
+            <p class="pack__total"><span data-i18n="pk.total">Разом за</span> <span class="pack__area">60</span> <span data-i18n="u.m2">м²</span>: <b class="odo" data-rate="8500">510 000</b> <span>₴</span></p>
+            <ul class="pack__list">
+              <li data-i18n="pk.2a">Нова електрика та сантехніка</li>
+              <li data-i18n="pk.2b">Стяжка, штукатурка, шпаклівка</li>
+              <li data-i18n="pk.2c">Плитка у ванній і на кухні</li>
+              <li data-i18n="pk.2d">Усі чистові роботи та клінінг</li>
+            </ul>
+            <p class="pack__term" data-i18n="pk.2t">Термін: від 3 місяців</p>
+            <button class="btn btn--accent pack__btn" type="button" data-pack="Капітальний"><span data-i18n="pk.choose">Обрати пакет</span></button>
+          </article>
+          <article class="pack">
+            <h3 class="pack__name" data-i18n="pk.3n">Дизайнерський</h3>
+            <p class="pack__for" data-i18n="pk.3f">Ремонт за дизайн-проєктом під ключ</p>
+            <p class="pack__price"><span data-i18n="from">від</span> <b>13 500</b> <span data-i18n="u.uahm2">₴/м²</span></p>
+            <p class="pack__total"><span data-i18n="pk.total">Разом за</span> <span class="pack__area">60</span> <span data-i18n="u.m2">м²</span>: <b class="odo" data-rate="13500">810 000</b> <span>₴</span></p>
+            <ul class="pack__list">
+              <li data-i18n="pk.3a">Дизайн-проєкт і 3D-візуалізації</li>
+              <li data-i18n="pk.3b">Складні стелі, ніші, приховані двері</li>
+              <li data-i18n="pk.3c">Авторський нагляд дизайнера</li>
+              <li data-i18n="pk.3d">Комплектація меблями й декором</li>
+            </ul>
+            <p class="pack__term" data-i18n="pk.3t">Термін: від 5 місяців</p>
+            <button class="btn btn--ghost pack__btn" type="button" data-pack="Дизайнерський"><span data-i18n="pk.choose">Обрати пакет</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Калькулятор (квиз из 4 шагов) -->
+    <section class="sec qcalc" id="calc">
+      <div class="wrap">
+        <div class="sec__head sec__head--row">
+          <div>
+            <p class="label" data-reveal><span data-i18n="calc.label">06 — Калькулятор</span></p>
+            <h2 class="h2" data-split data-i18n="q.title">Порахуйте вартість<br class="d"> за <em>чотири кроки</em></h2>
+          </div>
+          <p class="qcalc__sub" data-reveal data-i18n="q.sub">Оберіть послугу, рівень, площу й додаткові роботи — орієнтовна ціна оновлюється одразу. Точний кошторис підготуємо після безкоштовного заміру.</p>
+        </div>
+      </div>
+      <div class="quiz" data-quiz>
+        <div class="quiz__in wrap">
+          <div class="quiz__main" data-reveal>
+            <ol class="quiz__steps" aria-label="Кроки" data-i18n-aria="q.stepsAria">
+              <li class="is-active"><button type="button" data-go="0"><i>01</i><span data-i18n="q.s1">Послуга</span></button></li>
+              <li><button type="button" data-go="1"><i>02</i><span data-i18n="q.s2">Рівень</span></button></li>
+              <li><button type="button" data-go="2"><i>03</i><span data-i18n="q.s3">Площа</span></button></li>
+              <li><button type="button" data-go="3"><i>04</i><span data-i18n="q.s4">Додатково</span></button></li>
+            </ol>
+            <div class="quiz__bar"><i></i></div>
+
+            <div class="quiz__panes">
+              <!-- Шаг 1: услуга -->
+              <fieldset class="qpane is-active" data-pane="0">
+                <legend class="qpane__title" data-i18n="q.t1">Що потрібно зробити?</legend>
+                <div class="qopts qopts--srv" data-opts="service"></div>
+              </fieldset>
+              <!-- Шаг 2: уровень -->
+              <fieldset class="qpane" data-pane="1">
+                <legend class="qpane__title" data-i18n="q.t2">Оберіть рівень</legend>
+                <div class="qopts qopts--lvl" data-opts="level"></div>
+              </fieldset>
+              <!-- Шаг 3: площадь -->
+              <fieldset class="qpane" data-pane="2">
+                <legend class="qpane__title" data-i18n="q.t3">Яка площа?</legend>
+                <div class="qarea">
+                  <div class="calc__head">
+                    <p class="calc__label"><span data-q="areaLabel">Площа</span> <b class="calc__val"><span data-q="areaVal">60</span> <span data-i18n="u.m2">м²</span></b></p>
+                    <div class="calc__chips" data-q="chips"></div>
+                  </div>
+                  <div class="tape" data-tape role="slider" tabindex="0" aria-label="Площа, м²" data-i18n-aria="aria.area" aria-valuemin="20" aria-valuemax="250" aria-valuenow="60" data-min="20" data-max="250" data-value="60">
+                    <div class="tape__view"><div class="tape__strip" aria-hidden="true"><div class="tape__ticks"></div><i class="tape__hook"></i></div></div>
+                    <div class="tape__case" aria-hidden="true"><span class="tape__dial"><b>MIRVO</b></span><i class="tape__lock"></i></div>
+                    <div class="tape__ptr" aria-hidden="true"><span class="tape__bubble"><b>60</b> <span data-i18n="u.m2">м²</span></span></div>
+                  </div>
+                  <p class="qarea__hint" data-i18n="q.areaHint">Тягніть стрічку або натисніть на поділку. Стрілки на клавіатурі — по 1 м², із Shift — по 10.</p>
+                </div>
+              </fieldset>
+              <!-- Шаг 4: доп. работы -->
+              <fieldset class="qpane" data-pane="3">
+                <legend class="qpane__title" data-i18n="q.t4">Додаткові роботи</legend>
+                <p class="qpane__note" data-i18n="q.n4">Позначте те, що потрібно. Можна пропустити.</p>
+                <div class="qchecks" data-opts="extras"></div>
+              </fieldset>
+            </div>
+
+            <div class="quiz__nav">
+              <button class="btn btn--ghost quiz__back" type="button" data-back><span data-i18n="q.back">Назад</span></button>
+              <span class="quiz__count"><b>01</b> / 04</span>
+              <button class="btn btn--accent quiz__next" type="button" data-next><span data-q="nextLabel">Далі</span></button>
+            </div>
+          </div>
+
+          <aside class="qsum" data-reveal aria-live="polite">
+            <p class="qsum__label" data-i18n="q.sumLabel">Орієнтовна вартість</p>
+            <p class="qsum__range"><span class="qsum__from" data-i18n="from">від</span> <b class="odo" data-q="from">0</b> <span class="qsum__to" data-i18n="q.to">до</span> <b class="odo" data-q="to">0</b> <span class="qsum__cur">₴</span></p>
+            <dl class="qsum__list">
+              <div><dt data-i18n="q.s1">Послуга</dt><dd data-q="sService">—</dd></div>
+              <div><dt data-i18n="q.s2">Рівень</dt><dd data-q="sLevel">—</dd></div>
+              <div><dt data-i18n="q.s3">Площа</dt><dd data-q="sArea">—</dd></div>
+              <div class="qsum__base"><dt data-i18n="q.base">База</dt><dd data-q="sBase">—</dd></div>
+              <div><dt data-i18n="q.extra">Додаткові роботи</dt><dd data-q="sExtra">—</dd></div>
+            </dl>
+            <ul class="qsum__extras" data-q="sExtraList"></ul>
+            <button class="btn btn--accent qsum__btn" type="button" data-open-form><span data-i18n="q.cta">Отримати точний кошторис</span></button>
+            <p class="qsum__note" data-i18n="q.note">Ціни демонстраційні. Діапазон «від — до» залежить від стану об’єкта й обраних матеріалів.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Отзывы (демо) -->
+    <section class="sec reviews" id="reviews">
+      <div class="wrap">
+        <div class="sec__head sec__head--row">
+          <div>
+            <p class="label" data-reveal><span data-i18n="rv.label">07 — Відгуки</span></p>
+            <h2 class="h2" data-split data-i18n="rv.title">Що кажуть після<br class="d"> <em>передачі ключів</em></h2>
+          </div>
+          <p class="reviews__demo" data-reveal data-i18n="rv.demo">Демо-блок: у реальному проєкті тут будуть відгуки клієнтів з Google Maps.</p>
+        </div>
+        <div class="reviews__grid" data-stagger>
+          <figure class="review">
+            <blockquote data-i18n="rv.1">«Найбільше боялися, що кошторис виросте вдвічі. Не виріс: доплатили лише за теплу підлогу, яку самі додали посеред ремонту».</blockquote>
+            <figcaption><b data-i18n="rv.1n">Олена та Андрій</b><span data-i18n="rv.1o">Квартира 78 м², Київ</span></figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote data-i18n="rv.2">«Жила в іншому місті й бачила ремонт лише у фотозвітах. Приїхала на здачу — усе так, як на візуалізаціях».</blockquote>
+            <figcaption><b data-i18n="rv.2n">Марта</b><span data-i18n="rv.2o">Дизайн + ремонт, Львів</span></figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote data-i18n="rv.3">«Будували будинок з нуля. Подобалося, що на кожному етапі був один інженер, а не десять різних людей».</blockquote>
+            <figcaption><b data-i18n="rv.3n">Сергій</b><span data-i18n="rv.3o">Будинок 186 м², Київська обл.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section class="sec faq" id="faq">
+      <div class="faq__in wrap">
+        <div>
+          <p class="label" data-reveal><span data-i18n="faq.label">08 — Питання</span></p>
+          <h2 class="h2" data-split data-i18n="faq.title">Часті<br class="d"> <em>питання</em></h2>
+        </div>
+        <div class="faq__list" data-stagger>
+          <div class="qa"><button class="qa__q" type="button" aria-expanded="false"><span data-i18n="faq.1q">Скільки коштує замір і кошторис?</span><i></i></button><div class="qa__a"><div><p data-i18n="faq.1a">Замір і консультація — безкоштовно. Детальний кошторис теж безкоштовний, якщо ремонт робимо ми.</p></div></div></div>
+          <div class="qa"><button class="qa__q" type="button" aria-expanded="false"><span data-i18n="faq.2q">Чи може змінитися ціна під час ремонту?</span><i></i></button><div class="qa__a"><div><p data-i18n="faq.2a">Лише якщо ви самі додаєте роботи. Усе, що є в кошторисі, ми робимо за ціною з договору.</p></div></div></div>
+          <div class="qa"><button class="qa__q" type="button" aria-expanded="false"><span data-i18n="faq.3q">Як відбувається оплата?</span><i></i></button><div class="qa__a"><div><p data-i18n="faq.3a">Поетапно: ви платите за кожен етап після того, як прийняли попередній. Передоплати за весь ремонт немає.</p></div></div></div>
+          <div class="qa"><button class="qa__q" type="button" aria-expanded="false"><span data-i18n="faq.4q">Хто купує матеріали?</span><i></i></button><div class="qa__a"><div><p data-i18n="faq.4a">Чорнові — ми, вони вже в ціні за метр. Чистові обираєте ви, а ми можемо купити їх зі знижкою партнера до 15%.</p></div></div></div>
+          <div class="qa"><button class="qa__q" type="button" aria-expanded="false"><span data-i18n="faq.5q">Скільки триває ремонт квартири 60&nbsp;м²?</span><i></i></button><div class="qa__a"><div><p data-i18n="faq.5a">Капітальний ремонт — у середньому 3–4 місяці. Точний графік із датами кожного етапу ви отримаєте разом з кошторисом.</p></div></div></div>
+          <div class="qa"><button class="qa__q" type="button" aria-expanded="false"><span data-i18n="faq.6q">Ви працюєте лише в Києві та Львові?</span><i></i></button><div class="qa__a"><div><p data-i18n="faq.6a">І в областях: до 50 км від Києва та до 40 км від Львова. Будинки будуємо в межах цих зон.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Заявка -->
+    <section class="sec request" id="request">
+      <div class="request__in wrap">
+        <div class="request__text">
+          <p class="label" data-reveal><span data-i18n="rq.label">09 — Заявка</span></p>
+          <h2 class="h2" data-split data-i18n="rq.title">Порахуємо кошторис<br class="d"> за <em>2&nbsp;робочі дні</em></h2>
+          <p class="request__lead" data-reveal data-i18n="rq.lead">Залиште контакти — менеджер зателефонує, уточнить деталі й домовиться про безкоштовний замір.</p>
+          <ul class="request__points" data-stagger>
+            <li data-i18n="rq.p1">Замір і консультація — безкоштовно</li>
+            <li data-i18n="rq.p2">Кошторис з кожною позицією окремо</li>
+            <li data-i18n="rq.p3">Ні до чого не зобов’язує</li>
+          </ul>
+        </div>
+        <form class="form" novalidate data-reveal>
+          <div class="field"><label for="f-name" data-i18n="f.name">Ім’я</label><input class="input" id="f-name" name="name" type="text" autocomplete="name" required><small class="field__err" data-i18n="f.errName">Вкажіть ім’я</small></div>
+          <div class="field"><label for="f-phone" data-i18n="f.phone">Телефон</label><input class="input" id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380" required><small class="field__err" data-i18n="f.errPhone">Перевірте номер телефону</small></div>
+          <div class="field field--half">
+            <span class="field__label" id="f-service-l" data-i18n="f.service">Послуга</span>
+            <div class="select" data-select>
+              <button class="select__btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="f-service-l"><span class="is-ph" data-i18n="f.servicePh">Оберіть послугу</span><svg width="12" height="7" viewBox="0 0 12 7" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+              <ul class="select__panel" role="listbox" data-lenis-prevent>
+                <li role="option" data-value="remont" data-i18n="m.remont">Ремонт під ключ</li>
+                <li role="option" data-value="build" data-i18n="m.build">Будівництво будинків</li>
+                <li role="option" data-value="arch" data-i18n="m.arch">Архітектурний проєкт</li>
+                <li role="option" data-value="design" data-i18n="m.design">Дизайн-проєкт</li>
+                <li role="option" data-value="unknown" data-i18n="f.unknown">Ще не знаю — потрібна консультація</li>
+              </ul>
+              <input type="hidden" name="service">
+            </div>
+          </div>
+          <div class="field field--half"><label for="f-area" data-i18n="f.area">Площа, м²</label><input class="input" id="f-area" name="area" type="text" inputmode="numeric" placeholder="60"></div>
+          <div class="field"><label for="f-msg" data-i18n="f.msg">Коментар</label><textarea class="input input--area" id="f-msg" name="msg" rows="1"></textarea></div>
+          <button class="btn btn--accent form__submit" type="submit"><span data-i18n="f.send">Отримати кошторис</span></button>
+          <p class="form__legal" data-i18n="f.legal">Натискаючи кнопку, ви погоджуєтеся на обробку контактних даних.</p>
+          <div class="form__ok" aria-live="polite">
+            <b data-i18n="f.okT">Дякуємо!</b>
+            <p data-i18n="f.ok">Ми отримали заявку й зателефонуємо протягом робочого дня.</p>
+            <small data-i18n="f.okDemo">Демо-сайт: заявка нікуди не надсилається.</small>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Окно с формой: шторка снизу -->
+  <div class="qmodal" role="dialog" aria-modal="true" aria-labelledby="qmodal-t" aria-hidden="true" data-lenis-prevent>
+    <div class="qmodal__shade" data-close></div>
+    <div class="qmodal__box">
+      <button class="qmodal__x" type="button" data-close aria-label="Закрити" data-i18n-aria="q.close"><span></span><span></span></button>
+      <h2 class="qmodal__title" id="qmodal-t" data-i18n="q.mTitle">Точний кошторис за 2 робочі дні</h2>
+      <p class="qmodal__sum" data-q="mSum"></p>
+      <form class="form qmodal__form" novalidate>
+        <div class="field field--half"><label for="q-name" data-i18n="f.name">Ім’я</label><input class="input" id="q-name" name="name" type="text" autocomplete="name" required><small class="field__err" data-i18n="f.errName">Вкажіть ім’я</small></div>
+        <div class="field field--half"><label for="q-phone" data-i18n="f.phone">Телефон</label><input class="input" id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380" required><small class="field__err" data-i18n="f.errPhone">Перевірте номер телефону</small></div>
+        <div class="field"><label for="q-msg" data-i18n="f.msg">Коментар</label><textarea class="input input--area" id="q-msg" name="msg" rows="1"></textarea></div>
+        <button class="btn btn--accent form__submit" type="submit"><span data-i18n="f.send">Отримати кошторис</span></button>
+        <p class="form__legal" data-i18n="f.legal">Натискаючи кнопку, ви погоджуєтеся на обробку контактних даних.</p>
+        <div class="form__ok" aria-live="polite">
+          <b data-i18n="f.okT">Дякуємо!</b>
+          <p data-i18n="f.ok">Ми отримали заявку й зателефонуємо протягом робочого дня.</p>
+          <small data-i18n="f.okDemo">Демо-сайт: заявка нікуди не надсилається.</small>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+  <script src="js/layout.js?v=4" data-footer></script>
+  <script src="https://unpkg.com/lenis@1/dist/lenis.min.js"></script>
+  <script src="js/i18n.js?v=4"></script>
+  <script src="js/main.js?v=13"></script>
+  <script src="js/calc.js?v=3"></script>
+  <script type="module" src="js/house.js?v=4"></script>
+</body>
+</html>
